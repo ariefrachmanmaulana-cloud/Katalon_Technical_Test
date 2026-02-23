@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01_Verify_API_Producer_Consumer_Integration</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e7ea2990-0ac0-4d6d-9695-edfc14bce817</testCaseGuid>
+</TestCaseEntity>

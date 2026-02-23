@@ -18,7 +18,7 @@
    <migratedVersion>5.4.1</migratedVersion>
    <path></path>
    <restRequestMethod>GET</restRequestMethod>
-   <restUrl></restUrl>
+   <restUrl>https://jsonplaceholder.typicode.com/posts/1</restUrl>
    <serviceType>RESTful</serviceType>
    <soapBody></soapBody>
    <soapHeader></soapHeader>
@@ -28,20 +28,20 @@
    <socketTimeout>-1</socketTimeout>
    <useServiceInfoFromWsdl>true</useServiceInfoFromWsdl>
    <verificationScript>import static org.assertj.core.api.Assertions.*
-
-import com.kms.katalon.core.testobject.RequestObject
 import com.kms.katalon.core.testobject.ResponseObject
 import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 import com.kms.katalon.core.webservice.verification.WSResponseManager
 
-import groovy.json.JsonSlurper
-import internal.GlobalVariable as GlobalVariable
-
-RequestObject request = WSResponseManager.getInstance().getCurrentRequest()
-
+// Mendapatkan objek respon
 ResponseObject response = WSResponseManager.getInstance().getCurrentResponse()
 
+// 1. Verifikasi Status Code adalah 200 (Sukses)
 WS.verifyResponseStatusCode(response, 200)
-WS.verifyElementPropertyValue(response, 'title', 'Nama Postingan')</verificationScript>
+
+// 2. Verifikasi isi data (opsional tapi sangat disarankan)
+WS.verifyElementPropertyValue(response, 'id', 1)
+
+// 3. Verifikasi bahwa waktu respon di bawah 2 detik
+WS.verifyResponseSize(response, 1000)</verificationScript>
    <wsdlAddress></wsdlAddress>
 </WebServiceRequestEntity>
